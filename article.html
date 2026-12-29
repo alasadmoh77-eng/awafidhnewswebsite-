@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>تفاصيل الخبر | شبكة نوافذ الإعلامية</title>
-    <link rel="stylesheet" href="../assets/css/styles.css">
-    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         .article-header {
@@ -73,7 +73,7 @@
     <header>
         <div class="container">
             <div class="top-nav">
-                <a href="../index.html" class="logo">
+                <a href="index.html" class="logo">
                     <i class="fas fa-window-restore"></i>
                     نوافذ <span>الإعلامية</span>
                 </a>
@@ -86,7 +86,7 @@
             </div>
             <nav class="main-nav">
                 <ul id="category-menu">
-                    <li><a href="../index.html">الرئيسية</a></li>
+                    <li><a href="index.html">الرئيسية</a></li>
                 </ul>
             </nav>
         </div>
@@ -119,9 +119,9 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="../assets/js/storage.js"></script>
-    <script src="../assets/js/services/api.js"></script>
-    <script src="../assets/js/ui/render.js"></script>
+    <script src="storage.js"></script>
+    <script src="api.js"></script>
+    <script src="render.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', async () => {
             // Theme Init
@@ -132,7 +132,7 @@
             const articleId = params.get('id');
 
             if (!articleId) {
-                window.location.href = '../index.html';
+                window.location.href = 'index.html';
                 return;
             }
 
@@ -185,7 +185,7 @@
             const related = allArticles.filter(a => a.id !== article.id).slice(0, 3);
             const relatedGrid = document.getElementById('related-grid');
             if (related.length > 0) {
-                // Adjust paths since we are in /pages/
+                // Adjust paths since we are in /
                 relatedGrid.innerHTML = related.map(a => NawafidhRender.articleCard(a, categories)).join('');
             } else {
                 relatedGrid.innerHTML = '<p>لا توجد أخبار ذات صلة حالياً.</p>';

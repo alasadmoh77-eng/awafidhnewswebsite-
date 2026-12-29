@@ -8,7 +8,7 @@ const render = {
      * Helper to get correct path based on current location
      */
     getPrefix: () => {
-        return window.location.pathname.includes('/pages/') ? '' : 'pages/';
+        return window.location.pathname.includes('/') ? '' : '';
     },
 
     /**

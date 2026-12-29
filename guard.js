@@ -18,7 +18,7 @@ const guard = {
 
         if (allowedRoles.length > 0 && !allowedRoles.includes(user.role)) {
             alert('عذراً، ليس لديك صلاحية للوصول إلى هذه الصفحة.');
-            window.location.href = '../index.html';
+            window.location.href = 'index.html';
             return false;
         }
 

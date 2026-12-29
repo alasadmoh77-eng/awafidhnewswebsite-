@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>القسم | شبكة نوافذ الإعلامية</title>
-    <link rel="stylesheet" href="../assets/css/styles.css">
-    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
@@ -15,7 +15,7 @@
     <header>
         <div class="container">
             <div class="top-nav">
-                <a href="../index.html" class="logo">
+                <a href="index.html" class="logo">
                     <i class="fas fa-window-restore"></i>
                     نوافذ <span>الإعلامية</span>
                 </a>
@@ -26,7 +26,7 @@
             </div>
             <nav class="main-nav">
                 <ul id="category-menu">
-                    <li><a href="../index.html">الرئيسية</a></li>
+                    <li><a href="index.html">الرئيسية</a></li>
                 </ul>
             </nav>
         </div>
@@ -46,7 +46,7 @@
         <div id="no-results" style="display: none; text-align: center; padding: 100px 0;">
             <i class="fas fa-newspaper fa-4x" style="color: var(--border); margin-bottom: 20px;"></i>
             <h3>لا توجد أخبار في هذا القسم حالياً</h3>
-            <a href="../index.html" class="btn btn-primary" style="margin-top: 20px; display: inline-block;">العودة
+            <a href="index.html" class="btn btn-primary" style="margin-top: 20px; display: inline-block;">العودة
                 للرئيسية</a>
         </div>
     </main>
@@ -61,9 +61,9 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="../assets/js/storage.js"></script>
-    <script src="../assets/js/services/api.js"></script>
-    <script src="../assets/js/ui/render.js"></script>
+    <script src="storage.js"></script>
+    <script src="api.js"></script>
+    <script src="render.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', async () => {
             const savedTheme = localStorage.getItem('nawafidh_theme') || 'dark';
@@ -77,7 +77,7 @@
 
             const currentCat = categories.find(c => c.id === categoryId);
             if (!currentCat) {
-                window.location.href = '../index.html';
+                window.location.href = 'index.html';
                 return;
             }
 
